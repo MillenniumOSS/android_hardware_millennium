@@ -20,3 +20,21 @@ cc_library_shared {
     vendor: true,
     srcs: ["Cam3TranServerEngine.cpp"],
 }
+
+cc_library_shared {
+    name: "libtrancam_filelockmgr",
+    vendor: true,
+    srcs: ["trancam_filelockmgr.cpp"],
+}
+
+cc_library_shared {
+    name: "libcam3_tranelapsedtime",
+    vendor: true,
+    srcs: ["Cam3TranElapsedTime.cpp"],
+}
+
+cc_library_shared {
+    name: "libcam3_tranpriorityctrl",
+    vendor: true,
+    srcs: ["Cam3TranPriorityCtrl.cpp"],
+}
