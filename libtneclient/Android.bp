@@ -1,0 +1,9 @@
+//
+// SPDX-FileCopyrightText: MillenniumOSS
+// SPDX-License-Identifier: Apache-2.0
+//
+cc_library_shared {
+    name: "libtneclient",
+    vendor: true,
+    srcs: ["tneclient.cpp"],
+}
