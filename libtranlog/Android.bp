@@ -12,3 +12,10 @@ cc_library_shared {
     srcs: ["fyt.c"],
     shared_libs: ["liblog"],
 }
+
+cc_library_shared {
+    name: "libTran_Log",
+    vendor: true,
+    srcs: ["gtfo.cpp"],
+    compile_multilib: "64",
+}
